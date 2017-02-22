@@ -2,7 +2,7 @@ The following requirements are taking place for the development of the editors b
 
 Elements:
 * Classes with name, attributes and methods
-* Groups with name
+* Groups with name, groups can be nested
 * Relations / Associations with 2 labels in different styles
 
 Functionality:
