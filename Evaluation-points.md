@@ -4,7 +4,6 @@
     * time needed might be a better metric
         * artifacts to create (classes, styles, etc)
 * reusability and extensibility aspects 
-* which features can't be implemented at all, or only with tough workarounds
 * necessary aspects for users to get used to it
     * who are the users? do they know java? then pretty much no initial trainig, for sirius ?
     * how useful is the documentation (complex and easy aspects)
