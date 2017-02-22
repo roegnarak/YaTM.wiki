@@ -3,6 +3,7 @@
 * effort to built in single feature from scratch 
     * LoC for graphiti, doesn't work for sirius (maybe for some features if it is necessary to use java code)
     * time needed might be a better metric
+        * artifacts to create (classes, styles, etc)
 * reusability aspects 
     * effort to built in features after the architecture took place
     * what components can be reused, 
