@@ -7,5 +7,5 @@ Elements:
 
 Functionality:
 * step into groups (open in new editor, in the same editor (and in a new page))
-* adaptable edit policies to disable some features (f.e. creating a relation between two classes)
+* adaptable edit policies to disable some features (e.g. creating a relation between two classes)
 * optional: relations between relations
