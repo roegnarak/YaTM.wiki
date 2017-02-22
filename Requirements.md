@@ -10,4 +10,4 @@ Functionality:
 * adaptable edit policies to disable some features (e.g. creating a relation between two classes)
 * optional: relations between relations
 * toolkit palette view (changeable)
-* (context menu)
+* configuration context menu (rightclick, context buttons, etc.)
