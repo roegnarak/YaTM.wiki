@@ -9,5 +9,5 @@ Functionality:
 * step into groups (open in new editor, in the same editor (and in a new page))
 * adaptable edit policies to disable some features (e.g. creating a relation between two classes)
 * optional: relations between relations
-* toolkit palette
-* context menu
+* toolkit palette view (changeable)
+* (context menu)
