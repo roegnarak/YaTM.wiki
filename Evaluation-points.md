@@ -10,8 +10,9 @@
 * which features can't be implemented at all, or only with tough workarounds
 * necessary aspects for users to get used to it
     * who are the users? do they know java? then pretty much no initial trainig, for sirius ?
-    * how useful is the documentation 
+    * how useful is the documentation (complex and easy aspects)
     * how many examples can be found
+         * use custom ecore model
     * is there a community giving feedback, etc
 * what is needed to change an already implemented feature, how fast can that be done, how many points need to get touched etc
 * personal feeling while building the test editor, aspects which seem weird or not intuitive, aspects which are easy to handle 
