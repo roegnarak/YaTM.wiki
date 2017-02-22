@@ -12,7 +12,7 @@
     * who are the users? do they know java? then pretty much no initial trainig, for sirius ?
     * how useful is the documentation (complex and easy aspects)
     * how many examples can be found
-         * use custom ecore model
+         * examples to use custom ecore model
     * is there a community giving feedback, etc
 * what is needed to change an already implemented feature, how fast can that be done, how many points need to get touched etc
     * to extend graphical view
